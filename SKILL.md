@@ -8,7 +8,7 @@ Turn a short Facebook reel conversation into a Roblox-style vertical animation t
 - Record the creator, the caption, the date and the Facebook transcript when one is returned.
 - Download the audio with `~/workspace/bin/yt-dlp -f 'bestaudio/best' --extract-audio --audio-format mp3 -o '<slug>-reel.%(ext)s' '<reel url>'` and the video with `~/workspace/bin/yt-dlp -f 'best[ext=mp4]/best' -o '<slug>-reel.mp4' '<reel url>'`.
 - Align every word with `scripts/align_words.py <mp3>` in this skill. It uses faster-whisper with the PyAV patch from the render skill, so read that skill before you run it.
-- Send the timestamp list to the user before you plan the render. The list is in English, one line per spoken line, with the speaker and the start and end time.
+- Send the timestamp list and the mp3 to the user first. The list is in English, one line per spoken line, with the speaker and the start and end time. Then render right away. Do not wait for the user to say ok or yes. The user set this on 2026-12-06: every reel link goes straight from timestamps to a finished render.
 - Save the audio as `<slug>-reel-audio.mp3` and the timestamp list as `<slug>-timestamps-en.srt` under `~/workspace/your_files/`.
 
 ## Verify the burned text and censor bad words
@@ -19,13 +19,12 @@ Turn a short Facebook reel conversation into a Roblox-style vertical animation t
 - Censor every bad word in captions and stickers. Replace the vowel with an asterisk, for example Hell becomes H*LL. Keep the audio untouched.
 - Spell it PRNDL in every caption, sticker, script and file name you create.
 
-## Plan the assets and get a yes
+## Plan the assets and render right away
 
-- Describe the assets before you render. Name the characters, the places, the hero props, the camera and the caption colours.
-- Map each speaker to a place, an outfit and a caption colour. The caption colour follows the shirt colour unless the user says otherwise.
+- Decide the assets yourself and render immediately after sending the timestamps and mp3. Do not ask for a yes on the plan. Describe the plan in the delivery message instead, next to the finished file.
+- Name the characters, the places, the hero props, the camera and the caption colours. Map each speaker to a place, an outfit and a caption colour. The caption colour follows the shirt colour unless the user says otherwise; for cats with no shirt, use the original burned-text colour.
 - Use one place for a one-room conversation and two places for a two-location call. Never put two speakers who are in different places into one shot.
 - Name the hero prop for each joke. The PRNDL plate, the My Computer icon and the 500 pound cottage cheese wedge are the props the camera must zoom to.
-- Ask the user for a yes on the plan. Do not render before that yes.
 
 ## Render and deliver one file
 

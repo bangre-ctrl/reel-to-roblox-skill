@@ -8,7 +8,7 @@ Proven on three reels on 2026-12-05: PRNDL, My Computer and How to Cook.
 
 Copy this folder to `~/.claude/skills/reel_to_roblox/` or to your project's `.claude/skills/`, then ask your agent to turn a Facebook reel into a Roblox animation.
 
-Read `SKILL.md` first. It holds the full workflow: decode the reel link, download the audio and video, align the words, verify the burned text in the video frames, plan the assets, render with roblox-reels and deliver one captioned file.
+Read `SKILL.md` first. It holds the full workflow: decode the reel link, download the audio and video, align the words, verify the burned text in the video frames, plan the assets, render with roblox-reels and deliver one captioned file. Auto-execute: send the timestamps and mp3 to the user, then render right away. Never wait for an ok or yes before rendering.
 
 ## Rules that matter most
 
