@@ -43,3 +43,12 @@ The burned text in the video is the source of truth for every caption. Whisper g
 - Correct lines include "No bake, no refrigerate, no flour", "No carbs, no fat, no women, no crying", "No dogs, no hogs", "No chicken, no turkeys, no rabbit, you name it!" and "So first take 500 pounds of cottage cheese."
 - Chef is a girl with a ponytail, a white chef hat and a pink shirt. Caption starts white and turns yellow on the spoken word.
 - Render is `~/workspace/video-tools/roblox-howtocook/out/final/captioned.mp4`, 480x854, 22.10 seconds.
+
+### Indian
+
+- Reel by Shercat Holmes, 2026-11-08, "Replace the T with a D Equals Indian", 10.65 seconds.
+- Three cats in one living room (green sofa, plant on the left, gold painting on the wall). Cat 1 white/brown reads the comment, Cat 2 grey/cream, Cat 3 orange laughing with paws to its face.
+- The whole joke is T becomes D in the second half. The burned text proves it: Don't becomes Don'd, tell becomes Dell, to becomes do. The Facebook transcript saying "Dog" is wrong.
+- Correct lines are "Replace the T with a D=Indian", "Really?", "Don't--", "Don'd", "Dell me what do do--".
+- Cat 1 caption white, Cat 2 and Cat 3 caption yellow, matching the burned text.
+- Render is `~/workspace/video-tools/roblox-indian/out/final/captioned.mp4`, 480x854, 10.67 seconds, 320 frames.

@@ -1,6 +1,6 @@
 # Reel to Roblox Animation
 
-Turn a short Facebook reel conversation into a Roblox-style vertical animation that uses the original audio, word-synced karaoke captions and one finished file. The method was proven on three reels on 2026-12-05: PRNDL, My Computer and How to Cook. Each one went from link to finished render in the same chat.
+Turn a short Facebook reel conversation into a Roblox-style vertical animation that uses the original audio, word-synced karaoke captions and one finished file. The method was proven on four reels: PRNDL, My Computer and How to Cook on 2026-12-05, and Indian on 2026-12-06. Each one went from link to finished render in the same chat.
 
 ## Analyse the reel first
 
@@ -13,7 +13,7 @@ Turn a short Facebook reel conversation into a Roblox-style vertical animation t
 
 ## Verify the burned text and censor bad words
 
-- Read `references/verification.md` before you write any caption. It holds the rule and the three proven cases.
+- Read `references/verification.md` before you write any caption. It holds the rule and the four proven cases.
 - Extract frames from the video with ffmpeg and read the burned-in text on them. The burned text outranks the Facebook transcript and the Whisper transcript.
 - Correct every Whisper mishearing from the burned text. Fast speech makes Whisper hear the wrong word, and the wrong word is what the user will correct later.
 - Censor every bad word in captions and stickers. Replace the vowel with an asterisk, for example Hell becomes H*LL. Keep the audio untouched.
