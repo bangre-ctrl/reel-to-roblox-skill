@@ -1,0 +1,5 @@
+name: "reel_to_roblox"
+title: "Reel to Roblox Animation"
+description: "Turn a Facebook reel conversation into a Roblox-style vertical animation with the original audio, word-synced captions and one finished file."
+category: "Creation"
+include_in_prompt: false
