@@ -24,7 +24,7 @@ The burned text in the video is the source of truth for every caption. Whisper g
 - Whisper and the Facebook transcript wrote the wrong spellings. The burned text wrote PRNDL and Low and F.M.
 - Correct lines are "You mean the PRNDL?", "I know how to spell PRNDL.", "Park, Reverse, Neutral, Drive, and Low!", "I am not a child, Dad!", "Would you like AM or F.M.!"
 - The 14 to 15 second line "I am not a child, Dad!" had no caption in the first render. The frames prove it is there.
-- Render is `~/workspace/video-tools/roblox-prindle/out/final/captioned.mp4`, 480x854, 33.87 seconds.
+- Render is `~/workspace/video-tools/roblox-prindle/out/final/prndl.mp4`, 480x854, 33.87 seconds.
 
 ### My Computer
 
@@ -33,7 +33,7 @@ The burned text in the video is the source of truth for every caption. Whisper g
 - Office is a suited office worker at a desk with a desktop PC. Home is a casual young man in a yellow shirt on a sofa with a laptop.
 - Correct lines include "How can I click on your computer from my computer?" and "What is your computer doing on my computer?" and "I go to your house to click on your computer."
 - The line "What the hell?" is captioned "What the H*LL?" with the audio untouched.
-- Render is `~/workspace/video-tools/roblox-mycomputer/out/final/captioned.mp4`, 480x854, 29.07 seconds.
+- Render is `~/workspace/video-tools/roblox-mycomputer/out/final/my-computer.mp4`, 480x854, 29.07 seconds.
 
 ### How to Cook
 
@@ -42,7 +42,7 @@ The burned text in the video is the source of truth for every caption. Whisper g
 - Whisper wrote low-caliby, flower, fake, hot dogs and oligabas. The burned text wrote low calorie, flour, bake, dogs, hogs and oat bars.
 - Correct lines include "No bake, no refrigerate, no flour", "No carbs, no fat, no women, no crying", "No dogs, no hogs", "No chicken, no turkeys, no rabbit, you name it!" and "So first take 500 pounds of cottage cheese."
 - Chef is a girl with a ponytail, a white chef hat and a pink shirt. Caption starts white and turns yellow on the spoken word.
-- Render is `~/workspace/video-tools/roblox-howtocook/out/final/captioned.mp4`, 480x854, 22.10 seconds.
+- Render is `~/workspace/video-tools/roblox-howtocook/out/final/how-to-cook.mp4`, 480x854, 22.10 seconds.
 
 ### Indian
 
@@ -51,4 +51,4 @@ The burned text in the video is the source of truth for every caption. Whisper g
 - The whole joke is T becomes D in the second half. The burned text proves it: Don't becomes Don'd, tell becomes Dell, to becomes do. The Facebook transcript saying "Dog" is wrong.
 - Correct lines are "Replace the T with a D=Indian", "Really?", "Don't--", "Don'd", "Dell me what do do--".
 - Cat 1 caption white, Cat 2 and Cat 3 caption yellow, matching the burned text.
-- Render is `~/workspace/video-tools/roblox-indian/out/final/captioned.mp4`, 480x854, 10.67 seconds, 320 frames.
+- Render is `~/workspace/video-tools/roblox-indian/out/final/indian.mp4`, 480x854, 10.67 seconds, 320 frames.
