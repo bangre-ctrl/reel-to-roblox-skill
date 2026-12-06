@@ -51,4 +51,5 @@ The burned text in the video is the source of truth for every caption. Whisper g
 - The whole joke is T becomes D in the second half. The burned text proves it: Don't becomes Don'd, tell becomes Dell, to becomes do. The Facebook transcript saying "Dog" is wrong.
 - Correct lines are "Replace the T with a D=Indian", "Really?", "Don't--", "Don'd", "Dell me what do do--".
 - Cat 1 caption white, Cat 2 and Cat 3 caption yellow, matching the burned text.
-- Render is `~/workspace/video-tools/roblox-indian/out/final/indian.mp4`, 480x854, 10.67 seconds, 320 frames.
+- Timing correction (2026-12-06): Whisper mistimed the stuttered words — true times are Don't-- 4.90-5.50, Don'd 6.40-6.78, Don'd 8.60-8.94, Dell 8.94-9.16 (proven by RMS energy analysis + trimmed-segment re-transcription, not by Whisper's word timestamps). Fixed in indian-v2.mp4 with corrected words.json and SRT v3.
+- Render is `~/workspace/video-tools/roblox-indian/out/final/indian-v2.mp4`, 480x854, 10.65 seconds, 320 frames.

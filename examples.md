@@ -30,8 +30,9 @@ Four reels proved this method. The first three on 2026-12-05, the fourth on 2026
 
 - Source: Shercat Holmes, "Replace the T with a D Equals Indian", posted 2026-11-08, 10.65 seconds.
 - Audio: ~/workspace/your_files/indian-reel-audio.mp3
-- Timestamps: ~/workspace/your_files/indian-timestamps-en.srt
-- Render: ~/workspace/video-tools/roblox-indian/out/final/indian.mp4, 480x854, 10.67 seconds, 320 frames.
+- Timestamps: ~/workspace/your_files/indian-timestamps-en-v3.srt
+- Render: ~/workspace/video-tools/roblox-indian/out/final/indian-v2.mp4, 480x854, 10.65 seconds, 320 frames. (v1 indian.mp4 had wrong word timings — see lesson below.)
 - Lesson: the whole joke is T becomes D in the second half — Don't becomes Don'd, tell becomes Dell, to becomes do. The Facebook transcript saying "Dog" is wrong.
+- Timing lesson (2026-12-06): Whisper mistimes stuttered/repeated words by ~1 s — the first fix used base-Whisper times (Don't-- 5.60-6.16, Don'd 7.52-8.92) that were wrong; the true times are Don't-- 4.90-5.50, Don'd 6.40-6.78, Don'd 8.60-8.94, proven by RMS energy analysis + re-transcribing trimmed segments. The karaoke highlight itself was fine (active word is white). Also: story.ts WE() must use the word's end (.e), not its start (.s), or mouth-animation windows get truncated.
 - Three cats in one living room (green sofa, plant on the left, gold painting on the wall): Cat 1 white/brown reads the comment, Cat 2 grey/cream, Cat 3 orange laughing with paws to its face.
 - Captions: Cat 1 white, Cat 2 and Cat 3 yellow, matching the burned text.
